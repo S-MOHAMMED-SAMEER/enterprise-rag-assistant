@@ -1,0 +1,13 @@
+.vscode/
+venv/
+__pycache__/
+
+uploads/
+chroma_db/
+vectorstore/
+
+backend/uploads/
+backend/chroma_db/
+
+*.db
+.env
